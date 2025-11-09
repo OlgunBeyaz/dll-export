@@ -1,0 +1,17 @@
+FREEWARE NOTICE
+
+This software (Mira-Dll / DLL Export Viewer) is provided by the author below as Freeware —
+that is, it may be used and distributed free of charge.
+
+Important:
+- "Freeware" here means the software is provided free of charge. It is NOT a substitute for a
+  full open-source license nor does it grant explicit modification or redistribution rights beyond
+  typical "free-of-charge" usage. If you want a permissive open-source license (MIT, Apache, etc.)
+  or a restrictive commercial license, contact the author.
+
+Author: Kemal Akçocuk
+Year: 2025
+
+No warranty: The software is provided "as-is" and the author disclaims all warranties.
+
+For questions or a different licensing arrangement, contact the author.
